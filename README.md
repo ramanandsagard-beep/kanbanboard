@@ -2,6 +2,20 @@
 
 A complete Kanban board built with React (Vite), Tailwind CSS, JavaScript, `@dnd-kit`, and LocalStorage.
 
+## Screenshots
+
+Add these files to `assets/screenshots/`:
+
+- `kanban-light.png`
+- `kanban-dark.png`
+- `kanban-mobile.png`
+
+Then they will show automatically here:
+
+![Kanban Board Light](assets/screenshots/kanban-light.png)
+![Kanban Board Dark](assets/screenshots/kanban-dark.png)
+![Kanban Board Mobile](assets/screenshots/kanban-mobile.png)
+
 ## Features
 
 - Three columns: Todo, In Progress, Done
